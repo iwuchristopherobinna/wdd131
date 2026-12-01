@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Iwu Obinna Christopher jr </title>
+    <meta name="description" content="Get in touch or connect via GitHub, Interstride, and Facebook.">
+
+    <meta name="author" content="Iwu Obinna Christopher jr.">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/portfolio.css">
+    <script src="scripts/portfolio.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Primary Navigation">
+            <a href="index.html" class="brand-logo">Iwu Obinna Christopher jr</a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="glass-card hero-card">
+                <span class="status-pill">Contact</span>
+                <h1>Let's Connect</h1>
+                <p>Have a question, project idea, internship or job opportunity, or feedback on my work? Send a note below or reach out on my profiles.</p>
+            </div>
+        </section>
+
+        <section class="grid-2">
+           
+            <article class="glass-card card-pad">
+                <h2>Send a Message</h2>
+                <form id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">Topic</label>
+                        <select id="topic" name="topic">
+                            <option value="opportunity">Job / Internship Opportunity</option>
+                            <option value="project">Project or Collaboration</option>
+                            <option value="feedback">General Question / Feedback</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+                </form>
+            </article>
+
+            
+            <article class="glass-card card-pad">
+                <h2>Profiles &amp; Social Links</h2>
+                <p>Explore my repositories, career profile, and social updates directly:</p>
+
+                <div class="btn-group">
+                    <a href="https://github.com/iwuchristopherobinna" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
+                    <a href="https://student.interstride.com/profile" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Interstride Profile</a>
+                    <a href="https://www.facebook.com/share/1HhmJu23Q2/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Facebook Page</a>
+                </div>
+
+                <hr style="border: 0; border-top: 1px solid var(--glass-border); margin: 1.5rem 0;">
+
+                
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="copyright">&copy; <span id="current-year">2026</span> Iwu Obinna Christopher jr . All rights reserved.</p>
+            <ul class="social-links">
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://github.com/iwuchristopherobinna" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://student.interstride.com/profile" target="_blank" rel="noopener noreferrer">Interstride</a></li>
+                <li><a href="https://www.facebook.com/share/1HhmJu23Q2/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

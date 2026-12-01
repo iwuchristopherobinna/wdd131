@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects &amp; Work | Iwu Obinna Christopher jr</title>
+    <meta name="description" content="Explore completed projects, coursework assignments, and creative builds.">
+
+    <meta name="author" content="Iwu Obinna Christopher jr.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/portfolio.css">
+    <script src="scripts/portfolio.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Primary Navigation">
+            <a href="index.html" class="brand-logo">Iwu Obinna Christopher jr</a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="glass-card hero-card">
+                <span class="status-pill">Portfolio Showcase</span>
+                <h1>Projects, Assignments &amp; Creative Work</h1>
+                <p>A selection of web builds, coursework projects, and design experiments highlighting my layout, styling, and scripting work.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="web">Web Builds</button>
+                <button type="button" class="filter-btn" data-filter="coursework">Coursework</button>
+                <button type="button" class="filter-btn" data-filter="creative">Creative</button>
+            </div>
+
+            <div class="grid-2">
+                <article class="glass-card card-pad project-card" data-category="web">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Multi-page portfolio built with a minimal neutral palette, frosted glass surfaces, and responsive navigation.</p>
+                    <ul class="tag-list">
+                        <li class="tag">HTML5</li>
+                        <li class="tag">CSS3</li>
+                        <li class="tag">JavaScript</li>
+                    </ul>
+                    <a href="https://github.com/iwuchristopherobinna" target="_blank" rel="noopener noreferrer" class="text-link">View on GitHub →</a>
+                </article>
+
+                <article class="glass-card card-pad project-card" data-category="coursework">
+                    <h3>WDD 131 Site Plan &amp; Wireframes</h3>
+                    <p>Planning blueprint defining brand identity, target scenarios, color tokens, typography, and mobile/desktop wireframes.</p>
+                    <ul class="tag-list">
+                        <li class="tag">Planning</li>
+                        <li class="tag">SVG Wireframes</li>
+                        <li class="tag">WDD 131</li>
+                    </ul>
+                    <a href="siteplan.html" class="text-link">Open Site Plan →</a>
+                </article>
+
+                <article class="glass-card card-pad project-card" data-category="web">
+                    <h3>Interactive DOM &amp; Form Utility</h3>
+                    <p>Client-side interface demonstrating interactive filtering, responsive grids, and real-time form feedback.</p>
+                    <ul class="tag-list">
+                        <li class="tag">JavaScript</li>
+                        <li class="tag">Accessibility</li>
+                    </ul>
+                    <a href="https://github.com/iwuchristopherobinna" target="_blank" rel="noopener noreferrer" class="text-link">View Code →</a>
+                </article>
+
+                <article class="glass-card card-pad project-card" data-category="creative">
+                    <h3>Minimal Neutral UI Concept</h3>
+                    <p>Visual exploration pairing dark surfaces, subtle borders, and glassmorphism for high-contrast readability.</p>
+                    <ul class="tag-list">
+                        <li class="tag">UI Design</li>
+                        <li class="tag">Glassmorphism</li>
+                    </ul>
+                    <a href="contact.html" class="text-link">Discuss this work →</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="copyright">&copy; <span id="current-year">2026</span> Iwu Obinna Christopher jr. All rights reserved.</p>
+            <ul class="social-links">
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://github.com/iwuchristopherobinna" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://student.interstride.com/profile" target="_blank" rel="noopener noreferrer">Interstride</a></li>
+                <li><a href="https://www.facebook.com/share/1HhmJu23Q2/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
