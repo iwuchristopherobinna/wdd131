@@ -426,4 +426,41 @@ textarea:focus {
         justify-content: space-between;
         text-align: left;
     }
+
+
+
+    
+.hero-split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+.hero-photo-card {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    height: 340px;
+}
+
+.hero-side-photo {
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: inherit;
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .hero-split {
+        grid-template-columns: 1.45fr 1fr;
+    }
+
+    .hero-photo-card {
+        height: auto;
+    }
+}
 }
